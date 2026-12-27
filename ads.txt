@@ -1,0 +1,3 @@
+# SocialBox — Family-Safe Ads Declaration (Zero 18+ / Zero Popunder)
+# Monetag Site ID: 3620131 (socialbox-hub.vercel.app) | Vignette: 12485152 | In-Page Push: 12485144 | Push SW: 12485028, 12485139
+monetag.com, 3620131, DIRECT
